@@ -198,7 +198,7 @@ function explore(){
   +'<div class="explore-grid">'+EXPLORE.map((x,i)=>'<article class="region"><div class="region-icon">'+["◇","⌖","⌁","◉","↗","▧","🚗","◈"][i]+'</div><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p><div class="region-foot">DADOS DE PROGRESSO</div></article>').join("")+'</div>';
 }
 function settings(){
-  return head("PREFERÊNCIAS","Dados e ajustes","Controle a proteção contra spoilers e faça cópias dos dados locais.")
+  return head("PREFERÊNCIAS","Ajustes","Controle a proteção contra spoilers e faça cópias dos dados locais.")
   +'<div class="settings-grid"><section class="setting"><div class="switch-row"><h3>Proteção contra spoilers</h3><input class="switch" id="spoiler-setting" type="checkbox" '+(state.spoilerProtection?'checked':'')+'></div><p>Ativada por padrão. Oculte descrições sinalizadas como spoiler.</p></section><section class="setting"><h3>Plataforma principal</h3><p>O tracker está configurado para a lista de troféus do PS5.</p><select id="platform" class="select"><option value="PS5">PlayStation 5</option><option value="Xbox" disabled>Xbox (referência futura)</option></select></section><section class="setting"><h3>Exportar backup</h3><p>Baixe progresso e preferências em JSON.</p><button class="action primary" id="export">Exportar JSON</button></section><section class="setting"><h3>Importar backup</h3><p>Restaure um backup JSON exportado pelo Tracker.</p><input id="file" type="file" accept=".json,application/json" hidden><button class="action" id="import">Escolher arquivo JSON</button></section></div><p class="note">Os dados ficam neste navegador. Exporte uma cópia para não perder seu progresso se limpar os dados locais.</p>';
 }
 function exportData(){
@@ -216,7 +216,7 @@ async function importData(e){
     save();render();toast("Backup importado com sucesso.");
   }catch{toast("Arquivo inválido. Use um backup JSON do Tracker.")}finally{e.target.value=""}
 }
-const LABELS={dashboard:"VISÃO GERAL",trophies:"TROFÉUS",checklist:"100%",chapters:"CAPÍTULOS",explore:"EXPLORAÇÃO",settings:"DADOS E AJUSTES"};
+const LABELS={dashboard:"VISÃO GERAL",trophies:"TROFÉUS",checklist:"100%",chapters:"CAPÍTULOS",explore:"EXPLORAÇÃO",settings:"AJUSTES"};
 function go(p){page=p;document.querySelectorAll(".nav-item[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===p));render()}
 function bind(){
   document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));
