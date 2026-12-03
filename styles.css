@@ -190,3 +190,11 @@ main{margin-left:252px;min-height:100vh}
   .entry-heading .item-meta{margin-top:1px}
   .entry-details p{font-size:10px}
 }
+/* Check compacto sem moldura externa */
+.check-control{width:30px;height:30px;border:0;background:transparent;border-radius:9px;transition:transform .16s ease,opacity .16s ease}
+.check-control:hover{transform:scale(1.04);border:0;background:transparent}
+.check-control:focus-within{outline:none}
+.check{width:20px;height:20px;border-radius:6px}
+.check:after{font-size:14px}
+.check:checked{box-shadow:0 2px 8px #ff6f9f3b}
+@media(max-width:700px){.check-control{width:28px;height:28px}.check{width:20px;height:20px}}
