@@ -1,12 +1,16 @@
 # GTA VI Tracker
 
-PWA responsiva de acompanhamento pessoal com tema Vice City. Projeto independente, sem afiliação oficial.
+PWA responsiva para acompanhar troféus, checklist de 100%, capítulos e colecionáveis de GTA VI. Projeto independente, sem afiliação oficial.
 
-## Aviso sobre os dados
+## Fontes e critérios dos dados
 
-**Este projeto não contém dados oficiais de GTA VI.** Troféus, checklist e capítulos vêm como conteúdo demonstrativo, claramente marcado na interface. Nomes, requisitos, quantidade de capítulos, locais e progresso real não foram presumidos. Substitua os exemplos somente por informações verificadas.
+- **Troféus:** nomes e objetivos curtos transcritos das capturas do catálogo oficial do PlayStation fornecidas pelo usuário. O catálogo confirma o conjunto de 55 troféus single-player.
+- **Dicas detalhadas:** conferidas com o texto do Estadão/TechTudo Voxel enviado pelo usuário e com o guia da PowerPyx.
+- **Checklist de 100%:** metas compiladas do guia [PowerPyx](https://www.powerpyx.com/gta-6-100-completion-checklist-guide). Algumas linhas têm divergências entre guias, destacadas no próprio tracker em vez de tratadas como consenso.
+- **Observação do usuário:** no troféu do coquetel em Ocean Beach, outro drink além do Apple Martini também desbloqueou o troféu no teste do usuário.
+- **Exploração:** a tela mostra totais confirmados, mas ainda não contém coordenadas ou posições individuais de colecionáveis.
 
-O foco atual é PlayStation 5. A estrutura mantém uma referência para Xbox, sem afirmar disponibilidade ou paridade de recursos.
+Os guias são fontes independentes; não são documentos oficiais da Rockstar. Os nomes da lista de troféus foram conferidos nas capturas do PS5/PS App. Revisão dos dados: 3 de dezembro de 2026.
 
 ## Iniciar no Windows
 
@@ -34,22 +38,22 @@ Sem HTTPS, não é possível instalar esta cópia no iPhone a partir do endereç
 
 ## Recursos
 
-- Painel de progresso para troféus, checklist e capítulos.
+- Painel para os 55 troféus, 35 requisitos de 100% e 5 capítulos.
+- Busca e filtro dos troféus por categoria e estado.
+- Notas nos requisitos em que fontes divergem.
+- Resumo das metas de colecionáveis e exploração; posições individuais ainda não incluídas.
 - Marcações guardadas no armazenamento local do navegador.
-- Planejamento neutro por capítulos, sem eventos de história inventados.
-- Proteção contra spoilers ativada por padrão; conteúdo futuro aceita o campo `spoiler: true`.
-- Área de exploração preparada para expansão, sem mapa, coordenadas ou locais inventados.
 - Exportação e importação de backup JSON.
-- Manifest e service worker para instalação e uso offline após a primeira abertura online em localhost ou HTTPS.
+- Manifest e service worker para instalação e uso offline após a primeira abertura em localhost ou HTTPS.
 - Layout responsivo para computador e celular.
 
-Os dados ficam no navegador. Exportar regularmente mantém uma cópia do progresso caso os dados locais sejam limpos.
+Os dados de progresso ficam no navegador. Exporte regularmente uma cópia caso os dados locais sejam limpos.
 
 ## Arquivos
 
 - `index.html` — estrutura da aplicação
 - `styles.css` — tema e layout responsivo
-- `app.js` — telas, dados demonstrativos, salvamento e backup JSON
+- `app.js` — telas, dados, salvamento e backup JSON
 - `manifest.webmanifest` — metadados PWA
 - `service-worker.js` — cache para uso offline
 - `icon.svg` — ícone
