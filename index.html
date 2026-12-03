@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090912"><meta name="description" content="Seu painel pessoal de progresso para GTA VI.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="stylesheet" href="styles.css">
+  <title>GTA VI Tracker — Vice City</title>
+</head>
+<body><div class="shell">
+  <aside class="sidebar"><a class="brand" href="#"><span class="logo">VI</span><span><b>GTA VI</b><small>TRACKER</small></span></a>
+    <div class="side-label">SEU PROGRESSO</div><nav class="nav" aria-label="Navegação">
+      <button class="nav-item active" data-page="dashboard"><i>⌂</i>Visão geral</button><button class="nav-item" data-page="trophies"><i>◇</i>Troféus <span id="trophy-count">0/5</span></button>
+      <button class="nav-item" data-page="checklist"><i>✓</i>100%</button><button class="nav-item" data-page="chapters"><i>▤</i>Capítulos</button><button class="nav-item" data-page="explore"><i>⌖</i>Exploração</button><button class="nav-item mobile-settings" data-page="settings"><i>⚙</i>Ajustes</button>
+    </nav><div class="side-bottom"><div class="platform"><span>◉</span><div><small>PLATAFORMA PRINCIPAL</small><b>PlayStation 5</b></div><strong>PS5</strong></div><p>Referência Xbox preparada para dados futuros verificados.</p><button class="nav-item" data-page="settings"><i>⚙</i>Dados e ajustes</button><small class="legal">PROJETO INDEPENDENTE<br>Sem afiliação oficial</small></div>
+  </aside>
+  <main><header class="topbar"><div><span>VICE CITY</span><i>/</i><b id="crumb">VISÃO GERAL</b></div><aside><small><em></em>Salvamento local ativo</small><button id="spoiler-toggle" title="Alternar proteção contra spoilers">◉</button><b class="avatar">VI</b></aside></header>
+    <section id="content" class="content"></section><footer class="mobile-footer">GTA VI TRACKER <b>•</b> DADOS DE EXEMPLO</footer>
+  </main>
+</div><div id="toast" class="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
